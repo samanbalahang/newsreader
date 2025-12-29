@@ -1,0 +1,34 @@
+Create a complete Python solution for authenticating with a WordPress site using existing username and password credentials.
+
+Requirements:
+
+1. Create a WordPressAuth class with these methods:
+   - __init__(self, base_url): Initialize with WordPress site URL
+   - login(self, username, password): Authenticate and return session
+   - is_authenticated(self): Check if current session is valid
+   - logout(self): Clear authentication
+   - get_current_user(self): Return current user data
+
+2. The class should use proper WordPress REST API authentication (not wp-login.php). Use Application Passwords method if available, or appropriate API authentication.
+
+3. Use environment variables for configuration:
+   - Create a .env file format for storing credentials
+   - Create a .env.sample file showing the required variables
+   - Variables should include: WORDPRESS_URL, WORDPRESS_USERNAME, WORDPRESS_PASSWORD
+
+4. Make the class importable from another Python file:
+   - Clean, modular code with proper error handling
+   - Use try-except blocks for API requests
+   - Return meaningful error messages
+
+5. Include usage example in a separate file (main.py) that:
+   - Loads credentials from .env
+   - Creates an instance of WordPressAuth
+   - Logs in and demonstrates usage
+   - Handles authentication errors gracefully
+
+6. Use these Python packages (specify in requirements.txt):
+   - python-dotenv
+   - requests
+
+The solution should be production-ready, secure, and follow WordPress best practices for external application authentication.
